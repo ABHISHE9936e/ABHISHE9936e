@@ -1,15 +1,15 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,25:1d4ed8,55:7c3aed,85:ec4899,100:f43f5e&height=230§ion=header&text=ABHISHEK%20TRIPATHI&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=%E2%9A%A1%20FULL-STACK%20%E2%80%A2%20SYSTEMS%20%E2%80%A2%20OPEN%20SOURCE%20%E2%80%A2%20ALGORITHMS%20%E2%9A%A1&descAlignY=58&descSize=15&animation=twinkling" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,25:1d4ed8,55:7c3aed,85:ec4899,100:f43f5e&height=230§ion=header&text=ABHISHEK%20TRIPATHI&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=%E2%9A%A1%20DOMAIN%20EXPANSION%3A%20FULL-STACK%20%E2%80%A2%20SYSTEMS%20%E2%80%A2%20ALGORITHMS%20%E2%9A%A1&descAlignY=58&descSize=15&animation=twinkling" width="100%" />
 
   <br />
 
   <a href="https://leetcode.com/u/ABHISHEK9936/">
     <img src="https://img.shields.io/badge/LeetCode-ABHISHEK9936-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
-  <img src="https://img.shields.io/badge/Open_Source-Active-22C55E?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Mode-Limitless_Build-EC4899?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/Focus-Full--Stack_%26_Systems-38BDF8?style=for-the-badge&logo=linux&logoColor=black" />
   <br />
-  <img src="https://img.shields.io/badge/Mode-Shipping_%7C_C%2B%2B_%26_TS-A855F7?style=flat-square" />
+  <img src="https://img.shields.io/badge/Power-C%2B%2B_%7C_Java_%7C_TS-A855F7?style=flat-square" />
   <img src="https://img.shields.io/badge/Realtime-WebSockets_%26_SQL-06B6D4?style=flat-square" />
   <img src="https://img.shields.io/badge/Infra-Docker_%26_Nginx-F97316?style=flat-square" />
 </div>
@@ -18,20 +18,20 @@
 
 <table>
   <tr>
-    <td width="63%" valign="top">
-      <h3>👾 System Telemetry</h3>
+    <td width="60%" valign="top">
+      <h3>⚡ Limitless Terminal</h3>
       <pre>
 $ abhishek@manit-server ~
-├─ role     : B.Tech CSE @ MANIT Bhopal
-├─ building : Real-time apps & spatial systems
-├─ core     : C++ | Java | TypeScript | React
+├─ arc      : B.Tech CSE @ MANIT Bhopal
+├─ domain   : Real-time apps & spatial systems
+├─ weapons  : C++ | Java | TypeScript | React
 ├─ backend  : Node.js | Express | PostgreSQL
 ├─ infra    : Docker | Nginx | Linux
-└─ status   : [ONLINE] Shipping code & hunting PRs
+└─ state    : [UNLOCKED] Shipping commits & PRs
       </pre>
     </td>
-    <td width="37%" align="center" valign="middle">
-      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="240" alt="Coding Animation" />
+    <td width="40%" align="center" valign="middle">
+      <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExN2Q0b3h0d3Z2Z2R0b3h0d3Z2Z2R0b3h0d3Z2Z2R0b3h0d3Z2/3oKIPnAiaMCWs8nOsE/giphy.gif" width="250" alt="Anime Hacker Coding" />
     </td>
   </tr>
 </table>
@@ -39,7 +39,7 @@ $ abhishek@manit-server ~
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:6d28d9,100:0f172a&height=42&text=%E2%9A%A1%20CONTRIBUTION%20SNAKE%20%E2%9A%A1&fontSize=18&fontColor=38bdf8&animation=blinking" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:6d28d9,100:0f172a&height=42&text=%F0%9F%90%8D%20CONTRIBUTION%20SNAKE%20%F0%9F%90%8D&fontSize=18&fontColor=38bdf8&animation=blinking" width="100%" />
   <br /><br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ABHISHE9936e/ABHISHE9936e/output/github-contribution-grid-snake-dark.svg" />
@@ -51,7 +51,7 @@ $ abhishek@manit-server ~
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:ec4899,100:0f172a&height=42&text=%F0%9F%9B%A0%EF%B8%8F%20ENGINEERING%20ARSENAL%20%F0%9F%9B%A0%EF%B8%8F&fontSize=18&fontColor=ffffff&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:ec4899,100:0f172a&height=42&text=%E2%9A%94%EF%B8%8F%20ARSENAL%20%26%20TECH%20%E2%9A%94%EF%B8%8F&fontSize=18&fontColor=ffffff&animation=fadeIn" width="100%" />
 </div>
 
 <br />
