@@ -1,79 +1,68 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,25:1d4ed8,55:7c3aed,85:ec4899,100:f43f5e&height=230§ion=header&text=ABHISHEK%20TRIPATHI&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=%E2%9A%A1%20DOMAIN%20EXPANSION%3A%20FULL-STACK%20%E2%80%A2%20SYSTEMS%20%E2%80%A2%20ALGORITHMS%20%E2%9A%A1&descAlignY=58&descSize=15&animation=twinkling" width="100%" />
 
-  <br />
+# ⚡ ABHISHEK TRIPATHI ⚡
 
-  <a href="https://leetcode.com/u/ABHISHEK9936/">
-    <img src="https://img.shields.io/badge/LeetCode-ABHISHEK9936-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-  </a>
-  <img src="https://img.shields.io/badge/Mode-Limitless_Build-EC4899?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Focus-Full--Stack_%26_Systems-38BDF8?style=for-the-badge&logo=linux&logoColor=black" />
-  <br />
-  <img src="https://img.shields.io/badge/Power-C%2B%2B_%7C_Java_%7C_TS-A855F7?style=flat-square" />
-  <img src="https://img.shields.io/badge/Realtime-WebSockets_%26_SQL-06B6D4?style=flat-square" />
-  <img src="https://img.shields.io/badge/Infra-Docker_%26_Nginx-F97316?style=flat-square" />
+**B.Tech CSE @ MANIT Bhopal** · **Full-Stack & Systems** · **Open Source** · **Algorithms**
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-ABHISHEK9936-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/ABHISHEK9936/)
+![Mode](https://img.shields.io/badge/Domain_Expansion-Infinite_Commits-EC4899?style=for-the-badge&logo=github&logoColor=white)
+![Focus](https://img.shields.io/badge/Focus-Full--Stack_%26_Systems-38BDF8?style=for-the-badge&logo=linux&logoColor=black)
+
 </div>
 
 ---
 
-### ⚡ Limitless Terminal
+## 👾 Limitless Anime Terminal
 
 <pre>
-$ abhishek@manit-server ~
-├─ arc      : B.Tech CSE @ MANIT Bhopal
-├─ domain   : Real-time apps, spatial systems & distributed state
-├─ weapons  : C++ | Java | TypeScript | React | Next.js
-├─ backend  : Node.js | Express | PostgreSQL | MongoDB | Prisma | Redis
-├─ infra    : Docker | Nginx | Linux | Git | GitHub Actions
-└─ state    : [UNLOCKED] Shipping commits & sharpening systems fundamentals
+╔══════════════════════════════════════════════════════════════════════════════╗
+║  [DOMAIN EXPANSION: INFINITE COMMITS]   USER: abhishek@manit-server        ║
+╠══════════════════════════════════════════════════════════════════════════════╣
+║  ARC       ▶ B.Tech CSE @ MANIT Bhopal                                       ║
+║  STYLE     ▶ Real-Time WebSockets • Spatial Systems • Clean Architecture     ║
+║  ARSENAL   ▶ C++  |  Java  |  TypeScript  |  React  |  Next.js              ║
+║  BACKEND   ▶ Node.js  |  Express  |  PostgreSQL  |  MongoDB  |  Prisma      ║
+║  INFRA     ▶ Docker  |  Nginx  |  Linux  |  GitHub Actions                   ║
+║  POWER     ▶ [██████████░░] 85%   SPEED: [█████████░░░] 78%   STATE: ONLINE  ║
+╚══════════════════════════════════════════════════════════════════════════════╝
 </pre>
 
 ---
 
+## ⚔️ Tech Loadout
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:6d28d9,100:0f172a&height=42&text=%F0%9F%90%8D%20CONTRIBUTION%20SNAKE%20%F0%9F%90%8D&fontSize=18&fontColor=38bdf8&animation=blinking" width="100%" />
-  <br /><br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ABHISHE9936e/ABHISHE9936e/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ABHISHE9936e/ABHISHE9936e/output/github-contribution-grid-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/ABHISHE9936e/ABHISHE9936e/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
+
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+<br />
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+<br />
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
 </div>
 
 ---
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:ec4899,100:0f172a&height=42&text=%E2%9A%94%EF%B8%8F%20ARSENAL%20%26%20TECH%20%E2%9A%94%EF%B8%8F&fontSize=18&fontColor=ffffff&animation=fadeIn" width="100%" />
+## 🔥 Current Arcs
 
-  <br /><br />
-
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <br />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
-  <br />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-  <br />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f43f5e,25:ec4899,55:7c3aed,85:1d4ed8,100:050816&height=120§ion=footer&animation=twinkling" width="100%" />
-</div>
+| Arc | What I'm Building / Sharpening | Stack |
+| :--- | :--- | :--- |
+| **Realtime Systems** | Collaborative canvases, WebSocket rooms & low-latency state | TypeScript, React, Next.js, `ws` |
+| **Backend & Data** | Auth flows, schemas, queries & caching | Node.js, Express, PostgreSQL, Prisma, Redis |
+| **Cloud & Linux** | Reverse proxies, process managers, CI/CD & TLS | Docker, Nginx, Ubuntu, GitHub Actions |
+| **Algorithms** | Contest speed, graphs, DP & data structures | C++, Java |
