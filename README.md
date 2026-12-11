@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,35:1d4ed8,70:7c3aed,100:ec4899&height=220§ion=header&text=ABHISHEK%20TRIPATHI&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=%E2%9A%A1%20FULL-STACK%20%E2%80%A2%20SYSTEMS%20%E2%80%A2%20OPEN%20SOURCE%20%E2%80%A2%20ALGORITHMS%20%E2%9A%A1&descAlignY=60&descSize=15&animation=twinkling" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,25:1d4ed8,55:7c3aed,85:ec4899,100:f43f5e&height=230§ion=header&text=ABHISHEK%20TRIPATHI&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=%E2%9A%A1%20FULL-STACK%20%E2%80%A2%20SYSTEMS%20%E2%80%A2%20OPEN%20SOURCE%20%E2%80%A2%20ALGORITHMS%20%E2%9A%A1&descAlignY=58&descSize=15&animation=twinkling" width="100%" />
 
   <br />
 
@@ -14,23 +14,33 @@
   <img src="https://img.shields.io/badge/Infra-Docker_%26_Nginx-F97316?style=flat-square" />
 </div>
 
----
+<br />
 
-### 👾 Terminal
-
-<pre>
+<table>
+  <tr>
+    <td width="63%" valign="top">
+      <h3>👾 System Telemetry</h3>
+      <pre>
 $ abhishek@manit-server ~
 ├─ role     : B.Tech CSE @ MANIT Bhopal
-├─ building : Real-time web apps, spatial systems & distributed state
-├─ cp       : C++ & Java (LeetCode: ABHISHEK9936)
-└─ status   : [ONLINE] hunting clean PRs & sharpening systems fundamentals
-</pre>
+├─ building : Real-time apps & spatial systems
+├─ core     : C++ | Java | TypeScript | React
+├─ backend  : Node.js | Express | PostgreSQL
+├─ infra    : Docker | Nginx | Linux
+└─ status   : [ONLINE] Shipping code & hunting PRs
+      </pre>
+    </td>
+    <td width="37%" align="center" valign="middle">
+      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="240" alt="Coding Animation" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-### ⚡ Contribution Snake
-
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:6d28d9,100:0f172a&height=42&text=%E2%9A%A1%20CONTRIBUTION%20SNAKE%20%E2%9A%A1&fontSize=18&fontColor=38bdf8&animation=blinking" width="100%" />
+  <br /><br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ABHISHE9936e/ABHISHE9936e/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ABHISHE9936e/ABHISHE9936e/output/github-contribution-grid-snake.svg" />
@@ -40,33 +50,53 @@ $ abhishek@manit-server ~
 
 ---
 
-### 🛠️ Tech Stack
-
 <div align="center">
-
-**Languages**  
-<img src="https://skillicons.dev/icons?i=cpp,java,ts,js,sql,html,css" />
-
-**Frontend & Realtime**  
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" />
-
-**Backend & Databases**  
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,prisma,redis" />
-
-**Infra & Tools**  
-<img src="https://skillicons.dev/icons?i=docker,nginx,linux,git,github,vscode" />
-
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:ec4899,100:0f172a&height=42&text=%F0%9F%9B%A0%EF%B8%8F%20ENGINEERING%20ARSENAL%20%F0%9F%9B%A0%EF%B8%8F&fontSize=18&fontColor=ffffff&animation=fadeIn" width="100%" />
 </div>
 
----
+<br />
 
-### 📊 Live Metrics
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <b>⚔️ Core Languages</b><br /><br />
+      <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+    </td>
+    <td align="center" width="50%">
+      <b>🌐 Frontend & Realtime</b><br /><br />
+      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+      <img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <b>⚙️ Backend & Data</b><br /><br />
+      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
+      <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+      <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
+      <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+    </td>
+    <td align="center" width="50%">
+      <b>🚀 Infra & DevOps</b><br /><br />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+      <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+    </td>
+  </tr>
+</table>
+
+<br />
 
 <div align="center">
-  <img src="https://leetcard.jacoblin.cool/ABHISHEK9936?theme=dark&font=Fira%20Code&ext=heatmap" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ABHISHE9936e&theme=tokyonight&hide_border=true" width="48%" />
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,40:8b5cf6,70:3b82f6,100:090d16&height=110§ion=footer&animation=twinkling" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f43f5e,25:ec4899,55:7c3aed,85:1d4ed8,100:050816&height=120§ion=footer&animation=twinkling" width="100%" />
 </div>
