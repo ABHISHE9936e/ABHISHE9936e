@@ -14,27 +14,19 @@
   <img src="https://img.shields.io/badge/Infra-Docker_%26_Nginx-F97316?style=flat-square" />
 </div>
 
-<br />
+---
 
-<table>
-  <tr>
-    <td width="60%" valign="top">
-      <h3>⚡ Limitless Terminal</h3>
-      <pre>
+### ⚡ Limitless Terminal
+
+<pre>
 $ abhishek@manit-server ~
 ├─ arc      : B.Tech CSE @ MANIT Bhopal
-├─ domain   : Real-time apps & spatial systems
-├─ weapons  : C++ | Java | TypeScript | React
-├─ backend  : Node.js | Express | PostgreSQL
-├─ infra    : Docker | Nginx | Linux
-└─ state    : [UNLOCKED] Shipping commits & PRs
-      </pre>
-    </td>
-    <td width="40%" align="center" valign="middle">
-      <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExN2Q0b3h0d3Z2Z2R0b3h0d3Z2Z2R0b3h0d3Z2Z2R0b3h0d3Z2/3oKIPnAiaMCWs8nOsE/giphy.gif" width="250" alt="Anime Hacker Coding" />
-    </td>
-  </tr>
-</table>
+├─ domain   : Real-time apps, spatial systems & distributed state
+├─ weapons  : C++ | Java | TypeScript | React | Next.js
+├─ backend  : Node.js | Express | PostgreSQL | MongoDB | Prisma | Redis
+├─ infra    : Docker | Nginx | Linux | Git | GitHub Actions
+└─ state    : [UNLOCKED] Shipping commits & sharpening systems fundamentals
+</pre>
 
 ---
 
@@ -52,48 +44,33 @@ $ abhishek@manit-server ~
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:ec4899,100:0f172a&height=42&text=%E2%9A%94%EF%B8%8F%20ARSENAL%20%26%20TECH%20%E2%9A%94%EF%B8%8F&fontSize=18&fontColor=ffffff&animation=fadeIn" width="100%" />
+
+  <br /><br />
+
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <br />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+  <img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
+  <br />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+  <br />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
 </div>
-
-<br />
-
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <b>⚔️ Core Languages</b><br /><br />
-      <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-      <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-    </td>
-    <td align="center" width="50%">
-      <b>🌐 Frontend & Realtime</b><br /><br />
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-      <img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <b>⚙️ Backend & Data</b><br /><br />
-      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
-      <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-      <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-      <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
-      <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-    </td>
-    <td align="center" width="50%">
-      <b>🚀 Infra & DevOps</b><br /><br />
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-      <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-    </td>
-  </tr>
-</table>
 
 <br />
 
