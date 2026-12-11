@@ -2,34 +2,31 @@
 
 # ⚡ ABHISHEK TRIPATHI ⚡
 
-**B.Tech CSE @ MANIT Bhopal** · **Full-Stack & Systems** · **Open Source** · **Algorithms**
+`B.Tech CSE @ MANIT Bhopal` · `Full-Stack & Systems` · `Open Source` · `Algorithms`
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-ABHISHEK9936-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/ABHISHEK9936/)
-![Mode](https://img.shields.io/badge/Domain_Expansion-Infinite_Commits-EC4899?style=for-the-badge&logo=github&logoColor=white)
+![Domain](https://img.shields.io/badge/Domain_Expansion-Infinite_Commits-EC4899?style=for-the-badge&logo=github&logoColor=white)
 ![Focus](https://img.shields.io/badge/Focus-Full--Stack_%26_Systems-38BDF8?style=for-the-badge&logo=linux&logoColor=black)
 
 </div>
 
----
-
-## 👾 Limitless Anime Terminal
-
-<pre>
-╔══════════════════════════════════════════════════════════════════════════════╗
-║  [DOMAIN EXPANSION: INFINITE COMMITS]   USER: abhishek@manit-server        ║
-╠══════════════════════════════════════════════════════════════════════════════╣
-║  ARC       ▶ B.Tech CSE @ MANIT Bhopal                                       ║
-║  STYLE     ▶ Real-Time WebSockets • Spatial Systems • Clean Architecture     ║
-║  ARSENAL   ▶ C++  |  Java  |  TypeScript  |  React  |  Next.js              ║
-║  BACKEND   ▶ Node.js  |  Express  |  PostgreSQL  |  MongoDB  |  Prisma      ║
-║  INFRA     ▶ Docker  |  Nginx  |  Linux  |  GitHub Actions                   ║
-║  POWER     ▶ [██████████░░] 85%   SPEED: [█████████░░░] 78%   STATE: ONLINE  ║
-╚══════════════════════════════════════════════════════════════════════════════╝
-</pre>
+> **Limitless Terminal** — `abhishek@manit-server` · **Arc:** Real-time WebSockets, spatial systems & clean architecture · **State:** `[ONLINE]` shipping commits & PRs
 
 ---
 
-## ⚔️ Tech Loadout
+### 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ABHISHE9936e/ABHISHE9936e/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ABHISHE9936e/ABHISHE9936e/output/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/ABHISHE9936e/ABHISHE9936e/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
+
+---
+
+### ⚔️ Tech Loadout
 
 <div align="center">
 
@@ -58,9 +55,9 @@
 
 ---
 
-## 🔥 Current Arcs
+### 🔥 Current Arcs
 
-| Arc | What I'm Building / Sharpening | Stack |
+| Arc | Focus | Stack |
 | :--- | :--- | :--- |
 | **Realtime Systems** | Collaborative canvases, WebSocket rooms & low-latency state | TypeScript, React, Next.js, `ws` |
 | **Backend & Data** | Auth flows, schemas, queries & caching | Node.js, Express, PostgreSQL, Prisma, Redis |
