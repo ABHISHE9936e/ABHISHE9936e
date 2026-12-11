@@ -1,23 +1,48 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-hero-dark.svg">
-  <img alt="Abhishek Tripathi: B.Tech CSE @ MANIT Bhopal · Full-Stack Systems, Real-Time Architecture &amp; Algorithms. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “what if I rewrote it in Rust?”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
+  <img alt="Abhishek Tripathi: B.Tech CSE @ MANIT Bhopal · Full-Stack Systems, Real-Time Architecture & Algorithms. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “what if I rewrote it in Rust?”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
 </picture>
 </p>
 
-<p align="center"><b>Abhishek Tripathi</b> · B.Tech CSE @ MANIT Bhopal · Full-Stack Systems, Real-Time Architecture &amp; Algorithms</p>
+<p align="center">
+  <b>Abhishek Tripathi</b> · B.Tech CSE @ MANIT Bhopal · Full-Stack Systems, Real-Time Architecture & Algorithms
+  <br /><br />
+  <a href="https://leetcode.com/u/ABHISHEK9936/">
+    <img src="https://img.shields.io/badge/LeetCode-ABHISHEK9936-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+  <img src="https://img.shields.io/badge/AF_MODE-HYPERFOCUS_LOCKED-FF4D00?style=for-the-badge&logo=target&logoColor=white" />
+  <img src="https://img.shields.io/badge/STACK-C%2B%2B_%7C_Java_%7C_TS_%7C_Node-38BDF8?style=for-the-badge&logo=linux&logoColor=black" />
+</p>
 
+<pre>
+[REC ●] CAM-01 // MANIT-BHOPAL // AF-LOCK: ENGAGED
+├─ IN FOCUS     : Full-stack web apps, real-time WebSocket engines & backend infrastructure
+├─ HYPERFOCUS   : Deploying collaborative drawing & chat monorepo on Azure Ubuntu + HTTP/1.1 parser in Node.js
+├─ CORE WEAPONS : C++ · Java · TypeScript · JavaScript · React · Next.js · Node.js · Express · PostgreSQL · Prisma
+└─ ALGORITHMS   : Grinding DSA in C++ & Java (LeetCode: ABHISHEK9936)
+</pre>
 
-**In focus.** I build full-stack web applications, real-time systems, and low-level backend infrastructure using TypeScript, C++, Java, React, Next.js, Node.js, and PostgreSQL. Lately I've been engineering WebSocket-driven collaborative platforms, and deploying containerized services on Linux with Nginx and Docker.
+---
 
-**Currently hyperfocused on:** Deploying a real-time collaborative drawing and chat monorepo on Azure Ubuntu, implementing an HTTP/1.1 parser from scratch in Node.js, and grinding DSA in C++ and Java.
+#### 🐍 Contribution Snake
 
-#### Signal
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ABHISHE9936e/ABHISHE9936e/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ABHISHE9936e/ABHISHE9936e/output/github-contribution-grid-snake.svg">
+    <img alt="github-snake" src="https://raw.githubusercontent.com/ABHISHE9936e/ABHISHE9936e/output/github-contribution-grid-snake-dark.svg" width="100%">
+  </picture>
+</p>
+
+---
+
+#### 📡 Signal
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
-  <img alt="The last 365 days as a seismograph: 85 contributions on 25 active days. Longest streak 6 days, 3 stars, 1 followers, 1 years on GitHub. Languages: TypeScript 83%, JavaScript 11%, CSS 3%, Python 2%, C++ 0%." src="./assets/adhd-signal-light.svg" width="100%">
+  <img alt="The last 365 days as a seismograph: 85 contributions on 25 active days. Longest streak 6 days, 3 stars, 1 followers, 1 years on GitHub." src="./assets/adhd-signal-light.svg" width="100%">
 </picture>
 </p>
 
@@ -34,16 +59,40 @@
 
 </details>
 
-#### Open tabs
+---
+
+#### 🗂️ Open Tabs
 
 - `TAB 01` **[kinshow](https://github.com/ABHISHE9936e/kinshow)** · Free, open-source movie and TV show discovery platform. Browse 80+ movies, 250+ TV shows, streaming integration, and SEO optimized. Built with React + Vite.  
-  <sub>JavaScript</sub>
-- `TAB 02` **[offline-first-todo-app](https://github.com/ABHISHE9936e/offline-first-todo-app)**  
-  <sub>JavaScript</sub>
-- `TAB 03` **[draw](https://github.com/ABHISHE9936e/draw)**  
-  <sub>TypeScript</sub>
-- `TAB 04` **[sports-dashboard](https://github.com/ABHISHE9936e/sports-dashboard)**  
-  <sub>TypeScript</sub>
+  <sub>`JavaScript` · `React` · `Vite`</sub>
+- `TAB 02` **[offline-first-todo-app](https://github.com/ABHISHE9936e/offline-first-todo-app)** · Local-first task manager powered by browser IndexedDB with JWT auth and seamless online/offline database synchronization.  
+  <sub>`JavaScript` · `React` · `Node.js` · `MongoDB` · `IndexedDB`</sub>
+- `TAB 03` **[draw](https://github.com/ABHISHE9936e/draw)** · Real-time collaborative canvas & chat monorepo with multi-room WebSocket synchronization, PostgreSQL persistence, and cloud deployment.  
+  <sub>`TypeScript` · `Next.js` · `Express` · `WebSockets` · `Prisma` · `PostgreSQL`</sub>
+- `TAB 04` **[sports-dashboard](https://github.com/ABHISHE9936e/sports-dashboard)** · Live match telemetry and commentary engine using room-based WebSocket pub/sub and Arcjet rate-limit protection.  
+  <sub>`TypeScript` · `Express` · `Prisma` · `WebSockets`</sub>
+
+---
+
+#### ⚔️ Arsenal
+
+<p align="center">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <br />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+</p>
 
 <p align="center">
 <picture>
