@@ -1,78 +1,56 @@
-<div align="center">
-  <img src="./ninja-draw.gif" width="100%" alt="Ninja drawing sword entrance" />
-  <br /><br />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,25:1d4ed8,55:7c3aed,85:ec4899,100:f43f5e&height=230§ion=header&text=ABHISHEK%20TRIPATHI&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=%E2%9A%A1%20DOMAIN%20EXPANSION%3A%20FULL-STACK%20%E2%80%A2%20SYSTEMS%20%E2%80%A2%20ALGORITHMS%20%E2%9A%A1&descAlignY=58&descSize=15&animation=twinkling" width="100%" />
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/breakdown-hero-dark.svg">
+  <img alt="Abhishek Tripathi: B.Tech CSE @ MANIT Bhopal · Full-Stack Systems, Real-Time Architecture &amp; Algorithms. A visual-effects shot breakdown: a city with one tower for every day of the last year, as tall as that day was busy, shown as wireframe, clay, normals and depth passes and then the final sunset beauty pass, with the name as the title. 85 contributions on 25 active days." src="./assets/breakdown-hero-light.svg" width="100%">
+</picture>
+</p>
 
-  <br />
+<p align="center"><b>Abhishek Tripathi</b> · B.Tech CSE @ MANIT Bhopal · Full-Stack Systems, Real-Time Architecture &amp; Algorithms</p>
 
-  <a href="https://leetcode.com/u/ABHISHEK9936/">
-    <img src="https://img.shields.io/badge/LeetCode-ABHISHEK9936-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-  </a>
-  <img src="https://img.shields.io/badge/Domain_Expansion-Infinite_Commits-EC4899?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Focus-Full--Stack_%26_Systems-38BDF8?style=for-the-badge&logo=linux&logoColor=black" />
-  <br />
-  <img src="https://img.shields.io/badge/Power-C%2B%2B_%7C_Java_%7C_TS-A855F7?style=flat-square" />
-  <img src="https://img.shields.io/badge/Realtime-WebSockets_%26_SQL-06B6D4?style=flat-square" />
-  <img src="https://img.shields.io/badge/Infra-Docker_%26_Nginx-F97316?style=flat-square" />
-</div>
 
----
+**Logline.** I build full-stack web applications, real-time systems, and low-level backend infrastructure using TypeScript, C++, Java, React, Next.js, Node.js, and PostgreSQL. Lately I've been engineering WebSocket-driven collaborative platforms, and deploying containerized services on Linux with Nginx and Docker.
 
-### ⚡ Limitless Terminal
+**In production:** Deploying a real-time collaborative drawing and chat monorepo on Azure Ubuntu, implementing an HTTP/1.1 parser from scratch in Node.js, and grinding DSA in C++ and Java.
 
-<pre>
-$ abhishek@manit-server ~
-├─ arc      : B.Tech CSE @ MANIT Bhopal
-├─ domain   : Real-time WebSockets, spatial systems & clean architecture
-├─ weapons  : C++ | Java | TypeScript | React | Next.js
-├─ backend  : Node.js | Express | PostgreSQL | MongoDB | Prisma | Redis
-├─ infra    : Docker | Nginx | Linux | Git | GitHub Actions
-└─ status   : [ONLINE] Shipping commits & sharpening systems fundamentals
-</pre>
+#### Comp script
 
----
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/breakdown-script-dark.svg">
+  <img alt="Comp script: the last year is the background plate, frames 1001 to 1365, with kinshow, offline-first-todo-app, draw, sports-dashboard merged over it, then graded, written out as v025 and viewed. Render log: 85 contributions on 25 active days, longest streak 6 days, longest break 186 days, peak day December 11 with 15, 1 followers, 3 stars, on GitHub since 2025. Languages: TypeScript 83%, JavaScript 11%, CSS 3%, Python 2%, C++ 0%, HTML 0%." src="./assets/breakdown-script-light.svg" width="100%">
+</picture>
+</p>
 
-### 🐍 Contribution Snake
+<details>
+<summary><sub>Reading the breakdown</sub></summary>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ABHISHE9936e/ABHISHE9936e/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ABHISHE9936e/ABHISHE9936e/output/github-contribution-grid-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/ABHISHE9936e/ABHISHE9936e/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
-</div>
+- **The shot:** one tower per day of the last 12 months and one row per week, laid out like the contribution calendar (Sunday on the left). A tower is as tall as that day was busy, relative to your busiest day. This week is nearest the camera; the oldest week recedes toward the sun.
+- **The passes:** wireframe, clay, normals and depth are the render passes a CG artist checks before a shot goes out. The hero wipes through them to the final beauty pass, the way a breakdown reel does.
+- **The timeline:** one frame per day, from frame 1001 (where shots start) to 1365. Bar heights are daily contributions, and the diamond marks your busiest day.
+- **Comp script:** the year is the background plate. Featured repositories are Read nodes merged over it, each with a material preview in its language colour. The result is graded, then written out as version v025: one version for every active day.
+- **Colour chart:** language share by bytes across public repositories, above a grey ramp.
+- **The end card:** an on-set lighting reference kit, with a grey ball, a chrome ball reflecting the shot's sunset and a colour chart.
 
----
+<sub>Artwork: original animated SVG, generated by README Templates · template: Breakdown. Motion stops if your system asks for reduced motion.</sub>
 
-### ⚔️ Tech Loadout
+</details>
 
-<div align="center">
+#### Credits
 
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-<br />
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-<br />
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+- **[kinshow](https://github.com/ABHISHE9936e/kinshow)** · Free, open-source movie and TV show discovery platform. Browse 80+ movies, 250+ TV shows, streaming integration, and SEO optimized. Built with React + Vite.  
+  <sub>JavaScript</sub>
+- **[offline-first-todo-app](https://github.com/ABHISHE9936e/offline-first-todo-app)**  
+  <sub>JavaScript</sub>
+- **[draw](https://github.com/ABHISHE9936e/draw)**  
+  <sub>TypeScript</sub>
+- **[sports-dashboard](https://github.com/ABHISHE9936e/sports-dashboard)**  
+  <sub>TypeScript</sub>
 
-</div>
+**Toolkit:** TypeScript · JavaScript · CSS · Python
 
-<br />
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f43f5e,25:ec4899,55:7c3aed,85:1d4ed8,100:050816&height=120§ion=footer&animation=twinkling" width="100%" />
-</div>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/breakdown-end-dark.svg">
+  <img alt="End card: an on-set lighting reference kit, with a grey ball, a chrome ball and a colour chart. Thanks for watching." src="./assets/breakdown-end-light.svg" width="100%">
+</picture>
+</p>
