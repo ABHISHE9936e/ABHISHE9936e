@@ -1,4 +1,6 @@
 <div align="center">
+  <img src="./ninja-draw.gif" width="100%" alt="Ninja drawing sword entrance" />
+  <br /><br />
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,25:1d4ed8,55:7c3aed,85:ec4899,100:f43f5e&height=230§ion=header&text=ABHISHEK%20TRIPATHI&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=%E2%9A%A1%20DOMAIN%20EXPANSION%3A%20FULL-STACK%20%E2%80%A2%20SYSTEMS%20%E2%80%A2%20ALGORITHMS%20%E2%9A%A1&descAlignY=58&descSize=15&animation=twinkling" width="100%" />
 
   <br />
@@ -38,14 +40,6 @@ $ abhishek@manit-server ~
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ABHISHE9936e/ABHISHE9936e/output/github-contribution-grid-snake.svg" />
     <img alt="github-snake" src="https://raw.githubusercontent.com/ABHISHE9936e/ABHISHE9936e/output/github-contribution-grid-snake-dark.svg" />
   </picture>
-</div>
-
----
-
-### 📈 Contribution Activity Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ABHISHE9936e&theme=tokyo-night&bg_color=0d1117&color=38bdf8&line=a855f7&point=ec4899&area=true&hide_border=true" width="100%" />
 </div>
 
 ---
